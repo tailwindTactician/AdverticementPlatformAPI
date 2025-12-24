@@ -102,7 +102,7 @@ namespace Web.Controllers
             return StatusCode(response.StatusCode, response);
         }
 
-        [HttpPost("remove-role")]
+        [HttpDelete("remove-role")]
         [Authorize(Roles = "Admin")]
         public async Task<IActionResult> RemoveUserFromRole([FromBody] UserRoleDto model)
         {
