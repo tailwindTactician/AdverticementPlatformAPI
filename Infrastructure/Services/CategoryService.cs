@@ -1,7 +1,6 @@
 ﻿using Domain.Dtos;
 using Domain.Entities;
 using Domain.Response;
-using Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 using System.Net;
 using Application.DTOs;

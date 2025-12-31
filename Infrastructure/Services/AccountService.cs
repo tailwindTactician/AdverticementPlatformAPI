@@ -5,7 +5,6 @@ using System.Text;
 using Application.DTOs;
 using Domain.Dtos;
 using Domain.Response;
-using Infrastructure.Data;
 using Infrastructure.Identity;
 using Infrastructure.Services; // <-- Добавь этот using для AppUser
 using Microsoft.AspNetCore.Identity;

@@ -1,4 +1,4 @@
-using Infrastructure.Data;
+
 using Microsoft.AspNetCore.Identity;
 
 namespace Infrastructure.Seed;

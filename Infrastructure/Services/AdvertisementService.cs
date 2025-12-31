@@ -1,7 +1,6 @@
 ﻿using Domain.Dtos;
 using Domain.Entities;
 using Domain.Response;
-using Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 using System.Net;
 using Application.DTOs;
@@ -72,7 +71,8 @@ namespace Infrastructure.Services
                 CategoryId = dto.CategoryId,
                 UserId = userId,
                 CreatedAt = DateTime.UtcNow,
-                IsActive = true
+                IsActive = true,
+                ExpiresAt = dto.ExpiresAt ?? DateTime.UtcNow.AddDays(30) // <-- Добавлено: срок активности
             };
 
             _context.Advertisements.Add(ad);

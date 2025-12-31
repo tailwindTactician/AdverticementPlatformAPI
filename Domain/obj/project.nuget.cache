@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "WIY2GnA8U3k=",
+  "dgSpecHash": "iKd1siPRsUs=",
   "success": true,
   "projectFilePath": "C:\\Users\\mardin\\RiderProjects\\AdverticementPlatformAPI\\Domain\\Domain.csproj",
   "expectedPackageFiles": [
@@ -42,6 +42,9 @@
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.11\\microsoft.extensions.dependencyinjection.9.0.11.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.11\\microsoft.extensions.dependencyinjection.abstractions.9.0.11.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.dependencymodel\\9.0.11\\microsoft.extensions.dependencymodel.9.0.11.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\9.0.0\\microsoft.extensions.diagnostics.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\9.0.0\\microsoft.extensions.fileproviders.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\9.0.0\\microsoft.extensions.hosting.abstractions.9.0.0.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.identity.core\\9.0.11\\microsoft.extensions.identity.core.9.0.11.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.identity.stores\\9.0.11\\microsoft.extensions.identity.stores.9.0.11.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\microsoft.extensions.logging\\9.0.11\\microsoft.extensions.logging.9.0.11.nupkg.sha512",
@@ -62,6 +65,9 @@
     "C:\\Users\\mardin\\.nuget\\packages\\npgsql\\9.0.3\\npgsql.9.0.3.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\9.0.4\\npgsql.entityframeworkcore.postgresql.9.0.4.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\portable.bouncycastle\\1.9.0\\portable.bouncycastle.1.9.0.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\quartz\\3.15.1\\quartz.3.15.1.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\quartz.extensions.dependencyinjection\\3.15.1\\quartz.extensions.dependencyinjection.3.15.1.nupkg.sha512",
+    "C:\\Users\\mardin\\.nuget\\packages\\quartz.extensions.hosting\\3.15.1\\quartz.extensions.hosting.3.15.1.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\swashbuckle.aspnetcore\\9.0.6\\swashbuckle.aspnetcore.9.0.6.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\9.0.6\\swashbuckle.aspnetcore.swagger.9.0.6.nupkg.sha512",
     "C:\\Users\\mardin\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\9.0.6\\swashbuckle.aspnetcore.swaggergen.9.0.6.nupkg.sha512",
